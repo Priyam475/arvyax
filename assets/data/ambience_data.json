@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Forest Focus",
+    "tag": "Focus",
+    "duration": 5,
+    "imageUrl": "assets/images/forest.jpg",
+    "description": "Deep immersion in the heart of an ancient forest. Perfect for deep work and concentration.",
+    "sensoryChips": ["Binaural", "Breeze", "Birds"],
+    "audioUrl": "assets/audio/forest.mp3"
+  },
+  {
+    "id": "2",
+    "title": "Ocean Calm",
+    "tag": "Calm",
+    "duration": 10,
+    "imageUrl": "assets/images/ocean.jpg",
+    "description": "Gentle waves and a soft breeze to help you find your inner peace.",
+    "sensoryChips": ["Waves", "Mist", "Soft Light"],
+    "audioUrl": "assets/audio/ocean.mp3"
+  },
+  {
+    "id": "3",
+    "title": "Midnight Rain",
+    "tag": "Sleep",
+    "duration": 20,
+    "imageUrl": "assets/images/rain.webp",
+    "description": "Rhythmic rain patterns designed to guide you into a restful sleep.",
+    "sensoryChips": ["Rain", "Thunder", "Darkness"],
+    "audioUrl": "assets/audio/rain.mp3"
+  },
+  {
+    "id": "4",
+    "title": "Mountain Reset",
+    "tag": "Reset",
+    "duration": 3,
+    "imageUrl": "assets/images/mountain.jpg",
+    "description": "A quick mountain air reset to clear your mind and start fresh.",
+    "sensoryChips": ["Cold Air", "Echo", "Sunlight"],
+    "audioUrl": "assets/audio/mountain.mp3"
+  },
+  {
+    "id": "5",
+    "title": "Urban Zen",
+    "tag": "Focus",
+    "duration": 15,
+    "imageUrl": "assets/images/city.jpg",
+    "description": "Low-frequency city hums to mask distractions in a busy environment.",
+    "sensoryChips": ["Traffic Hum", "Coffee Shop", "Low Fi"],
+    "audioUrl": "assets/audio/city.mp3"
+  },
+  {
+    "id": "6",
+    "title": "Desert Stillness",
+    "tag": "Calm",
+    "duration": 12,
+    "imageUrl": "assets/images/desert.jpg",
+    "description": "Expansive silence and warm winds from the heart of the dunes.",
+    "sensoryChips": ["Heat", "Wind", "Sand"],
+    "audioUrl": "assets/audio/desert.mp3"
+  }
+]
